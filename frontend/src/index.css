@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-paper text-ink900 font-body dark:bg-ink-dark dark:text-paper;
+}
+
+::selection {
+  background-color: #F2A93B55;
+}
+
+.skeleton {
+  @apply animate-pulse bg-line/70 dark:bg-ink-light/50 rounded-card;
+}
+
+.offer-product-stage {
+  perspective: 1200px;
+  transform-style: preserve-3d;
+}
+
+.offer-product-image {
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  animation: offer-product-float 6s ease-in-out infinite;
+}
+
+.offer-product-platform {
+  transform: rotateX(62deg) translateZ(-24px);
+}
+
+.offer-orbit {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 74%;
+  height: 38%;
+  border: 1px solid rgb(255 255 255 / 42%);
+  border-radius: 50%;
+  transform-style: preserve-3d;
+  pointer-events: none;
+}
+
+.offer-orbit-one {
+  animation: offer-orbit-spin 11s linear infinite;
+}
+
+.offer-orbit-two {
+  width: 62%;
+  height: 52%;
+  border-color: rgb(255 255 255 / 22%);
+  animation: offer-orbit-spin 15s linear infinite reverse;
+}
+
+@keyframes offer-product-float {
+  0%, 100% { transform: translate3d(0, 2px, 24px) rotateY(-16deg) rotateX(5deg); }
+  50% { transform: translate3d(0, -12px, 48px) rotateY(13deg) rotateX(-2deg); }
+}
+
+@keyframes offer-orbit-spin {
+  from { transform: translate(-50%, -50%) rotateX(68deg) rotateZ(0deg); }
+  to { transform: translate(-50%, -50%) rotateX(68deg) rotateZ(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .offer-product-image,
+  .offer-orbit-one,
+  .offer-orbit-two {
+    animation: none;
+  }
+}

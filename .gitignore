@@ -1,0 +1,23 @@
+# Local secrets and access notes
+.env
+.env.*
+!backend/.env.example
+USER_ADMIN_DETAILS.txt
+*.local.txt
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Logs and local editor/OS files
+*.log
+.DS_Store
+Thumbs.db
