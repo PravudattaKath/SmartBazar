@@ -23,7 +23,7 @@ export default function Register() {
     } catch (err) {
       const message = err.response?.data?.errors
         ? Object.values(err.response.data.errors).flat().join(" ")
-        : "Registration failed. Please check your details.";
+        : err.message || "Registration failed. Please check your details.";
       setError(message);
     } finally {
       setLoading(false);

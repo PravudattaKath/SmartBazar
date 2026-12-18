@@ -1,11 +1,19 @@
-import api from "./api";
+import api, { API_CONFIGURED } from "./api";
+
+function requireAuthApi() {
+  if (!API_CONFIGURED) {
+    throw new Error("Account service is not connected yet. The store backend has not been deployed.");
+  }
+}
 
 export const authService = {
   async register(payload) {
+    requireAuthApi();
     const { data } = await api.post("/auth/register/", payload);
     return data;
   },
   async login(email, password) {
+    requireAuthApi();
     const { data } = await api.post("/auth/login/", { email, password });
     return data;
   },

@@ -34,6 +34,7 @@ jobs:
         run: npm run build
         env:
           VITE_CATALOG_ONLY: "true"
+          VITE_API_URL: ${{ secrets.VITE_API_URL }}
           GITHUB_ACTIONS: "true"
       - name: Preserve React routes on refresh
         run: cp frontend/dist/index.html frontend/dist/404.html

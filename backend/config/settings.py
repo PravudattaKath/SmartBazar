@@ -7,8 +7,8 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
 
 SECRET_KEY = os.getenv("SECRET_KEY", "dev-secret-key")
-DEBUG = os.getenv("DEBUG", "True") == "True"
-ALLOWED_HOSTS = ["*"]
+DEBUG = os.getenv("DEBUG", "True").lower() in ("true", "1", "yes")
+ALLOWED_HOSTS = [host.strip() for host in os.getenv("ALLOWED_HOSTS", "*").split(",") if host.strip()]
 
 JWT_SECRET = os.getenv("JWT_SECRET", "dev-jwt-secret")
 JWT_ACCESS_TTL_MINUTES = int(os.getenv("JWT_ACCESS_TTL_MINUTES", "30"))
@@ -56,21 +56,22 @@ MONGODB_HOST = os.getenv("MONGODB_HOST", "mongodb://localhost:27017/smartbazar")
 
 
 def connect_mongodb():
-    """Connect to the configured MongoDB instance with a safe fallback."""
+    """Connect to MongoDB and fail fast if a production database is unavailable."""
     candidates = [MONGODB_HOST]
     local_fallback = "mongodb://localhost:27017/smartbazar"
-    if MONGODB_HOST != local_fallback:
+    if DEBUG and MONGODB_HOST != local_fallback:
         candidates.append(local_fallback)
 
     for host in candidates:
         try:
-            mongoengine.connect(db=MONGODB_NAME, host=host)
+            mongoengine.connect(db=MONGODB_NAME, host=host, serverSelectionTimeoutMS=5000)
+            mongoengine.get_db().command("ping")
             return
         except Exception:
             continue
 
-    # Keep the app bootable when MongoDB is down, while still allowing
-    # the project to run in a development environment without a live DB.
+    if not DEBUG:
+        raise RuntimeError("MongoDB is unavailable. Set MONGODB_HOST to a reachable production database.")
     print("Warning: MongoDB is unavailable. Continuing without a live database connection.")
 
 
@@ -87,7 +88,7 @@ REST_FRAMEWORK = {
     "UNAUTHENTICATED_USER": None,
 }
 
-CORS_ALLOWED_ORIGINS = os.getenv("CORS_ALLOWED_ORIGINS", "http://localhost:5173").split(",")
+CORS_ALLOWED_ORIGINS = [origin.strip() for origin in os.getenv("CORS_ALLOWED_ORIGINS", "http://localhost:5173").split(",") if origin.strip()]
 FRONTEND_URL = os.getenv("FRONTEND_URL", "http://localhost:5173")
 
 STATIC_URL = "static/"

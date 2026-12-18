@@ -1,6 +1,9 @@
 import axios from "axios";
 
-export const BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:8000/api";
+// Localhost is a development convenience only. Production must provide the
+// publicly hosted API through VITE_API_URL.
+export const BASE_URL = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? "http://localhost:8000/api" : "");
+export const API_CONFIGURED = Boolean(BASE_URL);
 
 const api = axios.create({ baseURL: BASE_URL });
 
