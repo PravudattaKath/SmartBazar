@@ -6,6 +6,7 @@ import { useWishlist } from "../context/WishlistContext";
 import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 import { CATALOG_ONLY } from "../services/productService";
+import { API_CONFIGURED } from "../services/api";
 
 export default function ProductCard({ product }) {
   const { addToCart } = useCart();
@@ -55,7 +56,7 @@ export default function ProductCard({ product }) {
             {product.discount_percent}% OFF
           </span>
         )}
-        {!CATALOG_ONLY && <button
+        {(!CATALOG_ONLY || API_CONFIGURED) && <button
           onClick={handleWishlist}
           aria-label={wishlisted ? "Remove from wishlist" : "Add to wishlist"}
           className={`absolute top-2 right-2 w-7 h-7 rounded-full flex items-center justify-center transition ${
@@ -92,7 +93,7 @@ export default function ProductCard({ product }) {
           )}
         </div>
 
-        {!CATALOG_ONLY && <div className="mt-auto pt-2 flex gap-2">
+        {(!CATALOG_ONLY || API_CONFIGURED) && <div className="mt-auto pt-2 flex gap-2">
           <button
             onClick={handleAddToCart}
             disabled={!product.in_stock}

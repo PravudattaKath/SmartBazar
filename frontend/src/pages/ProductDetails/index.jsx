@@ -8,6 +8,7 @@ import { useWishlist } from "../../context/WishlistContext";
 import ProductGrid from "../../components/ProductGrid";
 import { Spinner } from "../../components/Loading";
 import { CATALOG_ONLY } from "../../services/productService";
+import { API_CONFIGURED } from "../../services/api";
 
 export default function ProductDetails() {
   const { id } = useParams();
@@ -144,7 +145,7 @@ export default function ProductDetails() {
           </p>
           <p className="text-sm text-ink/60 dark:text-paper/60 mt-1">Estimated delivery: 3-5 business days</p>
 
-          {!CATALOG_ONLY && <div className="flex gap-3 mt-6">
+          {(!CATALOG_ONLY || API_CONFIGURED) && <div className="flex gap-3 mt-6">
             <button
               onClick={handleAddToCart}
               disabled={!product.in_stock}
