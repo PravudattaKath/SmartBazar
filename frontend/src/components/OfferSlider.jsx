@@ -61,7 +61,7 @@ export default function OfferSlider() {
 
   const product = products[index] || products[0];
   const style = SLIDE_STYLES[index % SLIDE_STYLES.length];
-  const image = brokenImages[product.id] ? `/images/products/${product.group || "home"}.svg` : product.image;
+  const image = brokenImages[product.id] ? `${import.meta.env.BASE_URL}images/products/${product.group || "home"}.svg` : product.image;
 
   return (
     <div
@@ -81,7 +81,7 @@ export default function OfferSlider() {
       {products.map((item, slideIndex) => {
         const active = slideIndex === index;
         const slideStyle = SLIDE_STYLES[slideIndex % SLIDE_STYLES.length];
-        const slideImage = brokenImages[item.id] ? `/images/products/${item.group || "home"}.svg` : item.image;
+        const slideImage = brokenImages[item.id] ? `${import.meta.env.BASE_URL}images/products/${item.group || "home"}.svg` : item.image;
         return (
           <div
             key={item.id}
@@ -130,7 +130,7 @@ export default function OfferSlider() {
                 <div className="offer-orbit offer-orbit-two" />
                 <div className="offer-product-platform absolute inset-x-[12%] bottom-[8%] h-7 rounded-[50%] border border-white/40 bg-gradient-to-b from-white/35 to-white/5 shadow-[0_18px_35px_rgba(0,0,0,0.28)] backdrop-blur-sm" />
                 <img
-                  src={slideImage || `/images/products/${item.group || "home"}.svg`}
+                  src={slideImage || `${import.meta.env.BASE_URL}images/products/${item.group || "home"}.svg`}
                   alt={item.name}
                   className="offer-product-image relative z-10 max-h-full max-w-full rounded-xl object-contain drop-shadow-[0_28px_25px_rgba(0,0,0,0.46)] transition duration-700 group-hover:scale-105"
                   onError={() => setBrokenImages((current) => ({ ...current, [item.id]: true }))}

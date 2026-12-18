@@ -5,6 +5,7 @@ import { useAuth } from "../context/AuthContext";
 import { useWishlist } from "../context/WishlistContext";
 import { useNavigate } from "react-router-dom";
 import { useState } from "react";
+import { CATALOG_ONLY } from "../services/productService";
 
 export default function ProductCard({ product }) {
   const { addToCart } = useCart();
@@ -13,7 +14,7 @@ export default function ProductCard({ product }) {
   const navigate = useNavigate();
   const wishlisted = isWishlisted?.(product.id);
   const [imageFailed, setImageFailed] = useState(false);
-  const fallbackImage = `/images/products/${product.group || "home"}.svg`;
+  const fallbackImage = `${import.meta.env.BASE_URL}images/products/${product.group || "home"}.svg`;
 
   const handleAddToCart = async (e) => {
     e.preventDefault();
@@ -54,7 +55,7 @@ export default function ProductCard({ product }) {
             {product.discount_percent}% OFF
           </span>
         )}
-        <button
+        {!CATALOG_ONLY && <button
           onClick={handleWishlist}
           aria-label={wishlisted ? "Remove from wishlist" : "Add to wishlist"}
           className={`absolute top-2 right-2 w-7 h-7 rounded-full flex items-center justify-center transition ${
@@ -64,7 +65,7 @@ export default function ProductCard({ product }) {
           }`}
         >
           <Heart size={14} fill={wishlisted ? "currentColor" : "none"} />
-        </button>
+        </button>}
         {!product.in_stock && (
           <span className="absolute bottom-2 left-2 bg-ink/80 text-white text-[11px] px-2 py-0.5 rounded">
             Out of stock
@@ -91,7 +92,7 @@ export default function ProductCard({ product }) {
           )}
         </div>
 
-        <div className="mt-auto pt-2 flex gap-2">
+        {!CATALOG_ONLY && <div className="mt-auto pt-2 flex gap-2">
           <button
             onClick={handleAddToCart}
             disabled={!product.in_stock}
@@ -106,7 +107,7 @@ export default function ProductCard({ product }) {
           >
             Buy Now
           </button>
-        </div>
+        </div>}
       </div>
     </Link>
   );

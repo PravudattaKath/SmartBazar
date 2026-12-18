@@ -5,6 +5,7 @@ import SearchBar from "./SearchBar";
 import { useAuth } from "../context/AuthContext";
 import { useCart } from "../context/CartContext";
 import { useTheme } from "../context/ThemeContext";
+import { CATALOG_ONLY } from "../services/productService";
 
 function useLocationLabel() {
   const [label, setLabel] = useState("Select your location");
@@ -69,7 +70,7 @@ export default function Header() {
             {theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
           </button>
 
-          <div className="relative">
+          {!CATALOG_ONLY && <div className="relative">
             <button
               onClick={() => setAccountOpen((v) => !v)}
               className="flex items-center gap-1 text-sm"
@@ -105,16 +106,16 @@ export default function Header() {
                 )}
               </div>
             )}
-          </div>
+          </div>}
 
-          <Link to="/cart" className="relative" aria-label="Cart">
+          {!CATALOG_ONLY && <Link to="/cart" className="relative" aria-label="Cart">
             <ShoppingCart size={20} />
             {cartCount > 0 && (
               <span className="absolute -top-2 -right-2 bg-marigold text-ink text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center">
                 {cartCount}
               </span>
             )}
-          </Link>
+          </Link>}
         </div>
       </div>
 

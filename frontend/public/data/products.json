@@ -1,0 +1,3577 @@
+[
+  {
+    "id": "6b252c9af995fd28f4870a1b",
+    "name": "Inkwell Publishing Business Ultra-105",
+    "brand": "Inkwell Publishing",
+    "category_slug": "books-business",
+    "category_name": "Business",
+    "group": "books",
+    "description": "Inkwell Publishing Business Ultra-105 by Inkwell Publishing is a business essential. An engaging addition to your reading shelf, selected for curious readers and learners. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Inkwell Publishing",
+      "Category": "Business",
+      "Model": "Ultra-105",
+      "Format": "Paperback",
+      "Language": "English",
+      "Publisher": "SMART BAZAR Reading Collection"
+    },
+    "price": 373.5,
+    "discount_percent": 30,
+    "final_price": 261.45,
+    "rating": 4.5,
+    "review_count": 273,
+    "stock": 63,
+    "in_stock": true,
+    "images": [
+      "/images/products/inkwell-publishing-business-ultra-105.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "business",
+      "inkwell publishing",
+      "books",
+      "inkwell publishing business ultra-105",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a1f",
+    "name": "BrightMind Books Children's Books X-109",
+    "brand": "BrightMind Books",
+    "category_slug": "books-childrens-books",
+    "category_name": "Children's Books",
+    "group": "books",
+    "description": "BrightMind Books Children's Books X-109 by BrightMind Books is a children's books essential. An engaging addition to your reading shelf, selected for curious readers and learners. See the specifications for product details.",
+    "specifications": {
+      "Brand": "BrightMind Books",
+      "Category": "Children's Books",
+      "Model": "X-109",
+      "Format": "Paperback",
+      "Language": "English",
+      "Publisher": "SMART BAZAR Reading Collection"
+    },
+    "price": 473.1,
+    "discount_percent": 20,
+    "final_price": 378.48,
+    "rating": 4.0,
+    "review_count": 461,
+    "stock": 17,
+    "in_stock": true,
+    "images": [
+      "/images/products/brightmind-books-children-s-books-x-109.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "children's books",
+      "brightmind books",
+      "books",
+      "brightmind books children's books x-109",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a1d",
+    "name": "PageTurn Press Competitive Exams Classic-107",
+    "brand": "PageTurn Press",
+    "category_slug": "books-competitive-exams",
+    "category_name": "Competitive Exams",
+    "group": "books",
+    "description": "PageTurn Press Competitive Exams Classic-107 by PageTurn Press is a competitive exams essential. An engaging addition to your reading shelf, selected for curious readers and learners. See the specifications for product details.",
+    "specifications": {
+      "Brand": "PageTurn Press",
+      "Category": "Competitive Exams",
+      "Model": "Classic-107",
+      "Format": "Paperback",
+      "Language": "English",
+      "Publisher": "SMART BAZAR Reading Collection"
+    },
+    "price": 423.3,
+    "discount_percent": 10,
+    "final_price": 380.97,
+    "rating": 4.7,
+    "review_count": 367,
+    "stock": 85,
+    "in_stock": true,
+    "images": [
+      "/images/products/pageturn-press-competitive-exams-classic-107.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "competitive exams",
+      "pageturn press",
+      "books",
+      "pageturn press competitive exams classic-107",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a1c",
+    "name": "BrightMind Books Education Prime-106",
+    "brand": "BrightMind Books",
+    "category_slug": "books-education",
+    "category_name": "Education",
+    "group": "books",
+    "description": "BrightMind Books Education Prime-106 by BrightMind Books is a education essential. An engaging addition to your reading shelf, selected for curious readers and learners. See the specifications for product details.",
+    "specifications": {
+      "Brand": "BrightMind Books",
+      "Category": "Education",
+      "Model": "Prime-106",
+      "Format": "Paperback",
+      "Language": "English",
+      "Publisher": "SMART BAZAR Reading Collection"
+    },
+    "price": 398.4,
+    "discount_percent": 35,
+    "final_price": 258.96,
+    "rating": 4.6,
+    "review_count": 320,
+    "stock": 74,
+    "in_stock": true,
+    "images": [
+      "/images/products/brightmind-books-education-prime-106.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "education",
+      "brightmind books",
+      "books",
+      "brightmind books education prime-106",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a17",
+    "name": "PageTurn Press Fiction Pro-101",
+    "brand": "PageTurn Press",
+    "category_slug": "books-fiction",
+    "category_name": "Fiction",
+    "group": "books",
+    "description": "PageTurn Press Fiction Pro-101 by PageTurn Press is a fiction essential. An engaging addition to your reading shelf, selected for curious readers and learners. See the specifications for product details.",
+    "specifications": {
+      "Brand": "PageTurn Press",
+      "Category": "Fiction",
+      "Model": "Pro-101",
+      "Format": "Paperback",
+      "Language": "English",
+      "Publisher": "SMART BAZAR Reading Collection"
+    },
+    "price": 273.9,
+    "discount_percent": 10,
+    "final_price": 246.51,
+    "rating": 4.1,
+    "review_count": 85,
+    "stock": 19,
+    "in_stock": true,
+    "images": [
+      "/images/products/pageturn-press-fiction-pro-101.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "fiction",
+      "pageturn press",
+      "books",
+      "pageturn press fiction pro-101",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a18",
+    "name": "Inkwell Publishing Non-Fiction Max-102",
+    "brand": "Inkwell Publishing",
+    "category_slug": "books-non-fiction",
+    "category_name": "Non-Fiction",
+    "group": "books",
+    "description": "Inkwell Publishing Non-Fiction Max-102 by Inkwell Publishing is a non-fiction essential. An engaging addition to your reading shelf, selected for curious readers and learners. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Inkwell Publishing",
+      "Category": "Non-Fiction",
+      "Model": "Max-102",
+      "Format": "Paperback",
+      "Language": "English",
+      "Publisher": "SMART BAZAR Reading Collection"
+    },
+    "price": 298.8,
+    "discount_percent": 15,
+    "final_price": 253.98,
+    "rating": 4.2,
+    "review_count": 132,
+    "stock": 30,
+    "in_stock": true,
+    "images": [
+      "/images/products/inkwell-publishing-non-fiction-max-102.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "non-fiction",
+      "inkwell publishing",
+      "books",
+      "inkwell publishing non-fiction max-102",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a20",
+    "name": "PageTurn Press Novels Air-110",
+    "brand": "PageTurn Press",
+    "category_slug": "books-novels",
+    "category_name": "Novels",
+    "group": "books",
+    "description": "PageTurn Press Novels Air-110 by PageTurn Press is a novels essential. An engaging addition to your reading shelf, selected for curious readers and learners. See the specifications for product details.",
+    "specifications": {
+      "Brand": "PageTurn Press",
+      "Category": "Novels",
+      "Model": "Air-110",
+      "Format": "Paperback",
+      "Language": "English",
+      "Publisher": "SMART BAZAR Reading Collection"
+    },
+    "price": 498.0,
+    "discount_percent": 25,
+    "final_price": 373.5,
+    "rating": 4.1,
+    "review_count": 508,
+    "stock": 28,
+    "in_stock": true,
+    "images": [
+      "/images/products/pageturn-press-novels-air-110.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "novels",
+      "pageturn press",
+      "books",
+      "pageturn press novels air-110",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a19",
+    "name": "BrightMind Books Programming Plus-103",
+    "brand": "BrightMind Books",
+    "category_slug": "books-programming",
+    "category_name": "Programming",
+    "group": "books",
+    "description": "BrightMind Books Programming Plus-103 by BrightMind Books is a programming essential. An engaging addition to your reading shelf, selected for curious readers and learners. See the specifications for product details.",
+    "specifications": {
+      "Brand": "BrightMind Books",
+      "Category": "Programming",
+      "Model": "Plus-103",
+      "Format": "Paperback",
+      "Language": "English",
+      "Publisher": "SMART BAZAR Reading Collection"
+    },
+    "price": 323.7,
+    "discount_percent": 20,
+    "final_price": 258.96,
+    "rating": 4.3,
+    "review_count": 179,
+    "stock": 41,
+    "in_stock": true,
+    "images": [
+      "/images/products/brightmind-books-programming-plus-103.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "programming",
+      "brightmind books",
+      "books",
+      "brightmind books programming plus-103",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a1e",
+    "name": "Inkwell Publishing Self Help Edge-108",
+    "brand": "Inkwell Publishing",
+    "category_slug": "books-self-help",
+    "category_name": "Self Help",
+    "group": "books",
+    "description": "Inkwell Publishing Self Help Edge-108 by Inkwell Publishing is a self help essential. An engaging addition to your reading shelf, selected for curious readers and learners. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Inkwell Publishing",
+      "Category": "Self Help",
+      "Model": "Edge-108",
+      "Format": "Paperback",
+      "Language": "English",
+      "Publisher": "SMART BAZAR Reading Collection"
+    },
+    "price": 448.2,
+    "discount_percent": 15,
+    "final_price": 380.97,
+    "rating": 4.8,
+    "review_count": 414,
+    "stock": 96,
+    "in_stock": true,
+    "images": [
+      "/images/products/inkwell-publishing-self-help-edge-108.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "self help",
+      "inkwell publishing",
+      "books",
+      "inkwell publishing self help edge-108",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a1a",
+    "name": "PageTurn Press Technology Lite-104",
+    "brand": "PageTurn Press",
+    "category_slug": "books-technology",
+    "category_name": "Technology",
+    "group": "books",
+    "description": "PageTurn Press Technology Lite-104 by PageTurn Press is a technology essential. An engaging addition to your reading shelf, selected for curious readers and learners. See the specifications for product details.",
+    "specifications": {
+      "Brand": "PageTurn Press",
+      "Category": "Technology",
+      "Model": "Lite-104",
+      "Format": "Paperback",
+      "Language": "English",
+      "Publisher": "SMART BAZAR Reading Collection"
+    },
+    "price": 348.6,
+    "discount_percent": 25,
+    "final_price": 261.45,
+    "rating": 4.4,
+    "review_count": 226,
+    "stock": 52,
+    "in_stock": true,
+    "images": [
+      "/images/products/pageturn-press-technology-lite-104.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "technology",
+      "pageturn press",
+      "books",
+      "pageturn press technology lite-104",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a00",
+    "name": "Orbix Air Conditioners Air-110",
+    "brand": "Orbix",
+    "category_slug": "electronics-air-conditioners",
+    "category_name": "Air Conditioners",
+    "group": "electronics",
+    "description": "Orbix Air Conditioners Air-110 by Orbix is a air conditioners essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Orbix",
+      "Category": "Air Conditioners",
+      "Model": "Air-110",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 3598.0,
+    "discount_percent": 25,
+    "final_price": 2698.5,
+    "rating": 4.1,
+    "review_count": 508,
+    "stock": 28,
+    "in_stock": true,
+    "images": [
+      "/images/products/orbix-air-conditioners-air-110.avif"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "air conditioners",
+      "orbix",
+      "electronics",
+      "orbix air conditioners air-110",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a04",
+    "name": "Nimbus Cameras Lite-114",
+    "brand": "Nimbus",
+    "category_slug": "electronics-cameras",
+    "category_name": "Cameras",
+    "group": "electronics",
+    "description": "Nimbus Cameras Lite-114 by Nimbus is a cameras essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Nimbus",
+      "Category": "Cameras",
+      "Model": "Lite-114",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 4317.6,
+    "discount_percent": 15,
+    "final_price": 3669.96,
+    "rating": 4.5,
+    "review_count": 696,
+    "stock": 72,
+    "in_stock": true,
+    "images": [
+      "/images/products/nimbus-cameras-lite-114.webp"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "cameras",
+      "nimbus",
+      "electronics",
+      "nimbus cameras lite-114",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a06",
+    "name": "SmartPro Computer Accessories Prime-116",
+    "brand": "SmartPro",
+    "category_slug": "electronics-computer-accessories",
+    "category_name": "Computer Accessories",
+    "group": "electronics",
+    "description": "SmartPro Computer Accessories Prime-116 by SmartPro is a computer accessories essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "SmartPro",
+      "Category": "Computer Accessories",
+      "Model": "Prime-116",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 4677.4,
+    "discount_percent": 25,
+    "final_price": 3508.05,
+    "rating": 4.7,
+    "review_count": 790,
+    "stock": 94,
+    "in_stock": true,
+    "images": [
+      "/images/products/smartpro-computer-accessories-prime-116.webp"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "computer accessories",
+      "smartpro",
+      "electronics",
+      "smartpro computer accessories prime-116",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709fa",
+    "name": "Nimbus Computers Lite-104",
+    "brand": "Nimbus",
+    "category_slug": "electronics-computers",
+    "category_name": "Computers",
+    "group": "electronics",
+    "description": "Nimbus Computers Lite-104 by Nimbus is a computers essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Nimbus",
+      "Category": "Computers",
+      "Model": "Lite-104",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 2518.6,
+    "discount_percent": 25,
+    "final_price": 1888.95,
+    "rating": 4.4,
+    "review_count": 226,
+    "stock": 52,
+    "in_stock": true,
+    "images": [
+      "/images/products/nimbus-computers-lite-104.avif"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "computers",
+      "nimbus",
+      "electronics",
+      "nimbus computers lite-104",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a02",
+    "name": "Voltek Earbuds Max-112",
+    "brand": "Voltek",
+    "category_slug": "electronics-earbuds",
+    "category_name": "Earbuds",
+    "group": "electronics",
+    "description": "Voltek Earbuds Max-112 by Voltek is a earbuds essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Voltek",
+      "Category": "Earbuds",
+      "Model": "Max-112",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 3957.8,
+    "discount_percent": 35,
+    "final_price": 2572.57,
+    "rating": 4.3,
+    "review_count": 602,
+    "stock": 50,
+    "in_stock": true,
+    "images": [
+      "/images/products/voltek-earbuds-max-112.avif"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "earbuds",
+      "voltek",
+      "electronics",
+      "voltek earbuds max-112",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a01",
+    "name": "SmartPro Headphones Pro-111",
+    "brand": "SmartPro",
+    "category_slug": "electronics-headphones",
+    "category_name": "Headphones",
+    "group": "electronics",
+    "description": "SmartPro Headphones Pro-111 by SmartPro is a headphones essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "SmartPro",
+      "Category": "Headphones",
+      "Model": "Pro-111",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 3777.9,
+    "discount_percent": 30,
+    "final_price": 2644.53,
+    "rating": 4.2,
+    "review_count": 555,
+    "stock": 39,
+    "in_stock": true,
+    "images": [
+      "/images/products/smartpro-headphones-pro-111.avif"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "headphones",
+      "smartpro",
+      "electronics",
+      "smartpro headphones pro-111",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709f9",
+    "name": "Zenko Laptops Plus-103",
+    "brand": "Zenko",
+    "category_slug": "electronics-laptops",
+    "category_name": "Laptops",
+    "group": "electronics",
+    "description": "Zenko Laptops Plus-103 by Zenko is a laptops essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Zenko",
+      "Category": "Laptops",
+      "Model": "Plus-103",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 2338.7,
+    "discount_percent": 20,
+    "final_price": 1870.96,
+    "rating": 4.3,
+    "review_count": 179,
+    "stock": 41,
+    "in_stock": true,
+    "images": [
+      "/images/products/zenko-laptops-plus-103.avif"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "laptops",
+      "zenko",
+      "electronics",
+      "zenko laptops plus-103",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a07",
+    "name": "Voltek Mobile Accessories Classic-117",
+    "brand": "Voltek",
+    "category_slug": "electronics-mobile-accessories",
+    "category_name": "Mobile Accessories",
+    "group": "electronics",
+    "description": "Voltek Mobile Accessories Classic-117 by Voltek is a mobile accessories essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Voltek",
+      "Category": "Mobile Accessories",
+      "Model": "Classic-117",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 4857.3,
+    "discount_percent": 30,
+    "final_price": 3400.11,
+    "rating": 4.8,
+    "review_count": 837,
+    "stock": 15,
+    "in_stock": true,
+    "images": [
+      "/images/products/voltek-mobile-accessories-classic-117.avif"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "mobile accessories",
+      "voltek",
+      "electronics",
+      "voltek mobile accessories classic-117",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709f7",
+    "name": "SmartPro Mobiles Pro-101",
+    "brand": "SmartPro",
+    "category_slug": "electronics-mobiles",
+    "category_name": "Mobiles",
+    "group": "electronics",
+    "description": "SmartPro Mobiles Pro-101 by SmartPro is a mobiles essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "SmartPro",
+      "Category": "Mobiles",
+      "Model": "Pro-101",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 1978.9,
+    "discount_percent": 10,
+    "final_price": 1781.01,
+    "rating": 4.1,
+    "review_count": 85,
+    "stock": 19,
+    "in_stock": true,
+    "images": [
+      "/images/products/smartpro-mobiles-pro-101.webp"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "mobiles",
+      "smartpro",
+      "electronics",
+      "smartpro mobiles pro-101",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709fb",
+    "name": "Orbix Monitors Ultra-105",
+    "brand": "Orbix",
+    "category_slug": "electronics-monitors",
+    "category_name": "Monitors",
+    "group": "electronics",
+    "description": "Orbix Monitors Ultra-105 by Orbix is a monitors essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Orbix",
+      "Category": "Monitors",
+      "Model": "Ultra-105",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 2698.5,
+    "discount_percent": 30,
+    "final_price": 1888.95,
+    "rating": 4.5,
+    "review_count": 273,
+    "stock": 63,
+    "in_stock": true,
+    "images": [
+      "/images/products/orbix-monitors-ultra-105.avif"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "monitors",
+      "orbix",
+      "electronics",
+      "orbix monitors ultra-105",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709fe",
+    "name": "Zenko Refrigerators Edge-108",
+    "brand": "Zenko",
+    "category_slug": "electronics-refrigerators",
+    "category_name": "Refrigerators",
+    "group": "electronics",
+    "description": "Zenko Refrigerators Edge-108 by Zenko is a refrigerators essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Zenko",
+      "Category": "Refrigerators",
+      "Model": "Edge-108",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 3238.2,
+    "discount_percent": 15,
+    "final_price": 2752.47,
+    "rating": 4.8,
+    "review_count": 414,
+    "stock": 96,
+    "in_stock": true,
+    "images": [
+      "/images/products/zenko-refrigerators-edge-108.webp"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "refrigerators",
+      "zenko",
+      "electronics",
+      "zenko refrigerators edge-108",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a05",
+    "name": "Orbix Smart Watches Ultra-115",
+    "brand": "Orbix",
+    "category_slug": "electronics-smart-watches",
+    "category_name": "Smart Watches",
+    "group": "electronics",
+    "description": "Orbix Smart Watches Ultra-115 by Orbix is a smart watches essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Orbix",
+      "Category": "Smart Watches",
+      "Model": "Ultra-115",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 4497.5,
+    "discount_percent": 20,
+    "final_price": 3598.0,
+    "rating": 4.6,
+    "review_count": 743,
+    "stock": 83,
+    "in_stock": true,
+    "images": [
+      "/images/products/orbix-smart-watches-ultra-115.webp"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "smart watches",
+      "orbix",
+      "electronics",
+      "orbix smart watches ultra-115",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709f8",
+    "name": "Voltek Smartphones Max-102",
+    "brand": "Voltek",
+    "category_slug": "electronics-smartphones",
+    "category_name": "Smartphones",
+    "group": "electronics",
+    "description": "Voltek Smartphones Max-102 by Voltek is a smartphones essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Voltek",
+      "Category": "Smartphones",
+      "Model": "Max-102",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 2158.8,
+    "discount_percent": 15,
+    "final_price": 1834.98,
+    "rating": 4.2,
+    "review_count": 132,
+    "stock": 30,
+    "in_stock": true,
+    "images": [
+      "/images/products/voltek-smartphones-max-102.avif"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "smartphones",
+      "voltek",
+      "electronics",
+      "voltek smartphones max-102",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a03",
+    "name": "Zenko Speakers Plus-113",
+    "brand": "Zenko",
+    "category_slug": "electronics-speakers",
+    "category_name": "Speakers",
+    "group": "electronics",
+    "description": "Zenko Speakers Plus-113 by Zenko is a speakers essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Zenko",
+      "Category": "Speakers",
+      "Model": "Plus-113",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 4137.7,
+    "discount_percent": 10,
+    "final_price": 3723.93,
+    "rating": 4.4,
+    "review_count": 649,
+    "stock": 61,
+    "in_stock": true,
+    "images": [
+      "/images/products/zenko-speakers-plus-113.avif"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "speakers",
+      "zenko",
+      "electronics",
+      "zenko speakers plus-113",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709fd",
+    "name": "Voltek TVs Classic-107",
+    "brand": "Voltek",
+    "category_slug": "electronics-tvs",
+    "category_name": "TVs",
+    "group": "electronics",
+    "description": "Voltek TVs Classic-107 by Voltek is a tvs essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Voltek",
+      "Category": "TVs",
+      "Model": "Classic-107",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 3058.3,
+    "discount_percent": 10,
+    "final_price": 2752.47,
+    "rating": 4.7,
+    "review_count": 367,
+    "stock": 85,
+    "in_stock": true,
+    "images": [
+      "/images/products/voltek-tvs-classic-107.webp"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "tvs",
+      "voltek",
+      "electronics",
+      "voltek tvs classic-107",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709fc",
+    "name": "SmartPro Tablets Prime-106",
+    "brand": "SmartPro",
+    "category_slug": "electronics-tablets",
+    "category_name": "Tablets",
+    "group": "electronics",
+    "description": "SmartPro Tablets Prime-106 by SmartPro is a tablets essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "SmartPro",
+      "Category": "Tablets",
+      "Model": "Prime-106",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 2878.4,
+    "discount_percent": 35,
+    "final_price": 1870.96,
+    "rating": 4.6,
+    "review_count": 320,
+    "stock": 74,
+    "in_stock": true,
+    "images": [
+      "/images/products/smartpro-tablets-prime-106.avif"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "tablets",
+      "smartpro",
+      "electronics",
+      "smartpro tablets prime-106",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709ff",
+    "name": "Nimbus Washing Machines X-109",
+    "brand": "Nimbus",
+    "category_slug": "electronics-washing-machines",
+    "category_name": "Washing Machines",
+    "group": "electronics",
+    "description": "Nimbus Washing Machines X-109 by Nimbus is a washing machines essential. A dependable everyday device with useful features for home, work, and entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Nimbus",
+      "Category": "Washing Machines",
+      "Model": "X-109",
+      "Warranty": "1 year manufacturer warranty",
+      "Connectivity": "Varies by model",
+      "In the box": "Product and user guide"
+    },
+    "price": 3418.1,
+    "discount_percent": 20,
+    "final_price": 2734.48,
+    "rating": 4.0,
+    "review_count": 461,
+    "stock": 17,
+    "in_stock": true,
+    "images": [
+      "/images/products/nimbus-washing-machines-x-109.webp"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "sizes": [],
+    "tags": [
+      "washing machines",
+      "nimbus",
+      "electronics",
+      "nimbus washing machines x-109",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709df",
+    "name": "Northline Accessories Max-112",
+    "brand": "Northline",
+    "category_slug": "fashion-men-accessories",
+    "category_name": "Accessories",
+    "group": "fashion-men",
+    "description": "Northline Accessories Max-112 by Northline is a accessories essential. A versatile wardrobe essential designed for comfortable everyday wear. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Northline",
+      "Category": "Accessories",
+      "Model": "Max-112",
+      "Material": "Comfort-fit blended fabric",
+      "Care": "Machine wash cold",
+      "Fit": "Regular fit"
+    },
+    "price": 1097.8,
+    "discount_percent": 35,
+    "final_price": 713.57,
+    "rating": 4.3,
+    "review_count": 602,
+    "stock": 50,
+    "in_stock": true,
+    "images": [
+      "/images/products/northline-accessories-max-112.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "accessories",
+      "northline",
+      "fashion-men",
+      "northline accessories max-112",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709de",
+    "name": "Fitwell Bags Pro-111",
+    "brand": "Fitwell",
+    "category_slug": "fashion-men-bags",
+    "category_name": "Bags",
+    "group": "fashion-men",
+    "description": "Fitwell Bags Pro-111 by Fitwell is a bags essential. A versatile wardrobe essential designed for comfortable everyday wear. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Fitwell",
+      "Category": "Bags",
+      "Model": "Pro-111",
+      "Material": "Comfort-fit blended fabric",
+      "Care": "Machine wash cold",
+      "Fit": "Regular fit"
+    },
+    "price": 1047.9,
+    "discount_percent": 30,
+    "final_price": 733.53,
+    "rating": 4.2,
+    "review_count": 555,
+    "stock": 39,
+    "in_stock": true,
+    "images": [
+      "/images/products/fitwell-bags-pro-111.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "bags",
+      "fitwell",
+      "fashion-men",
+      "fitwell bags pro-111",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709dd",
+    "name": "Denimo Belts Air-110",
+    "brand": "Denimo",
+    "category_slug": "fashion-men-belts",
+    "category_name": "Belts",
+    "group": "fashion-men",
+    "description": "Denimo Belts Air-110 by Denimo is a belts essential. A versatile wardrobe essential designed for comfortable everyday wear. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Denimo",
+      "Category": "Belts",
+      "Model": "Air-110",
+      "Material": "Comfort-fit blended fabric",
+      "Care": "Machine wash cold",
+      "Fit": "Regular fit"
+    },
+    "price": 998.0,
+    "discount_percent": 25,
+    "final_price": 748.5,
+    "rating": 4.1,
+    "review_count": 508,
+    "stock": 28,
+    "in_stock": true,
+    "images": [
+      "/images/products/denimo-belts-air-110.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "belts",
+      "denimo",
+      "fashion-men",
+      "denimo belts air-110",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709d8",
+    "name": "UrbanThread Half Pants Ultra-105",
+    "brand": "UrbanThread",
+    "category_slug": "fashion-men-half-pants",
+    "category_name": "Half Pants",
+    "group": "fashion-men",
+    "description": "UrbanThread Half Pants Ultra-105 by UrbanThread is a half pants essential. A versatile wardrobe essential designed for comfortable everyday wear. See the specifications for product details.",
+    "specifications": {
+      "Brand": "UrbanThread",
+      "Category": "Half Pants",
+      "Model": "Ultra-105",
+      "Material": "Comfort-fit blended fabric",
+      "Care": "Machine wash cold",
+      "Fit": "Regular fit"
+    },
+    "price": 748.5,
+    "discount_percent": 30,
+    "final_price": 523.95,
+    "rating": 4.5,
+    "review_count": 273,
+    "stock": 63,
+    "in_stock": true,
+    "images": [
+      "/images/products/urbanthread-half-pants-ultra-105.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "half pants",
+      "urbanthread",
+      "fashion-men",
+      "urbanthread half pants ultra-105",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709d9",
+    "name": "Denimo Jackets Prime-106",
+    "brand": "Denimo",
+    "category_slug": "fashion-men-jackets",
+    "category_name": "Jackets",
+    "group": "fashion-men",
+    "description": "Denimo Jackets Prime-106 by Denimo is a jackets essential. A versatile wardrobe essential designed for comfortable everyday wear. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Denimo",
+      "Category": "Jackets",
+      "Model": "Prime-106",
+      "Material": "Comfort-fit blended fabric",
+      "Care": "Machine wash cold",
+      "Fit": "Regular fit"
+    },
+    "price": 798.4,
+    "discount_percent": 35,
+    "final_price": 518.96,
+    "rating": 4.6,
+    "review_count": 320,
+    "stock": 74,
+    "in_stock": true,
+    "images": [
+      "/images/products/denimo-jackets-prime-106.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "jackets",
+      "denimo",
+      "fashion-men",
+      "denimo jackets prime-106",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709d6",
+    "name": "Fitwell Jeans Plus-103",
+    "brand": "Fitwell",
+    "category_slug": "fashion-men-jeans",
+    "category_name": "Jeans",
+    "group": "fashion-men",
+    "description": "Fitwell Jeans Plus-103 by Fitwell is a jeans essential. A versatile wardrobe essential designed for comfortable everyday wear. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Fitwell",
+      "Category": "Jeans",
+      "Model": "Plus-103",
+      "Material": "Comfort-fit blended fabric",
+      "Care": "Machine wash cold",
+      "Fit": "Regular fit"
+    },
+    "price": 648.7,
+    "discount_percent": 20,
+    "final_price": 518.96,
+    "rating": 4.3,
+    "review_count": 179,
+    "stock": 41,
+    "in_stock": true,
+    "images": [
+      "/images/products/fitwell-jeans-plus-103.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "jeans",
+      "fitwell",
+      "fashion-men",
+      "fitwell jeans plus-103",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709d7",
+    "name": "Northline Pants Lite-104",
+    "brand": "Northline",
+    "category_slug": "fashion-men-pants",
+    "category_name": "Pants",
+    "group": "fashion-men",
+    "description": "Northline Pants Lite-104 by Northline is a pants essential. A versatile wardrobe essential designed for comfortable everyday wear. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Northline",
+      "Category": "Pants",
+      "Model": "Lite-104",
+      "Material": "Comfort-fit blended fabric",
+      "Care": "Machine wash cold",
+      "Fit": "Regular fit"
+    },
+    "price": 698.6,
+    "discount_percent": 25,
+    "final_price": 523.95,
+    "rating": 4.4,
+    "review_count": 226,
+    "stock": 52,
+    "in_stock": true,
+    "images": [
+      "/images/products/northline-pants-lite-104.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "pants",
+      "northline",
+      "fashion-men",
+      "northline pants lite-104",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709d4",
+    "name": "UrbanThread Shirts Pro-101",
+    "brand": "UrbanThread",
+    "category_slug": "fashion-men-shirts",
+    "category_name": "Shirts",
+    "group": "fashion-men",
+    "description": "UrbanThread Shirts Pro-101 by UrbanThread is a shirts essential. A versatile wardrobe essential designed for comfortable everyday wear. See the specifications for product details.",
+    "specifications": {
+      "Brand": "UrbanThread",
+      "Category": "Shirts",
+      "Model": "Pro-101",
+      "Material": "Comfort-fit blended fabric",
+      "Care": "Machine wash cold",
+      "Fit": "Regular fit"
+    },
+    "price": 548.9,
+    "discount_percent": 10,
+    "final_price": 494.01,
+    "rating": 4.1,
+    "review_count": 85,
+    "stock": 19,
+    "in_stock": true,
+    "images": [
+      "/images/products/urbanthread-shirts-pro-101.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "shirts",
+      "urbanthread",
+      "fashion-men",
+      "urbanthread shirts pro-101",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709da",
+    "name": "Fitwell Shoes Classic-107",
+    "brand": "Fitwell",
+    "category_slug": "fashion-men-shoes",
+    "category_name": "Shoes",
+    "group": "fashion-men",
+    "description": "Fitwell Shoes Classic-107 by Fitwell is a shoes essential. A versatile wardrobe essential designed for comfortable everyday wear. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Fitwell",
+      "Category": "Shoes",
+      "Model": "Classic-107",
+      "Material": "Comfort-fit blended fabric",
+      "Care": "Machine wash cold",
+      "Fit": "Regular fit"
+    },
+    "price": 848.3,
+    "discount_percent": 10,
+    "final_price": 763.47,
+    "rating": 4.7,
+    "review_count": 367,
+    "stock": 85,
+    "in_stock": true,
+    "images": [
+      "/images/products/fitwell-shoes-classic-107.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "shoes",
+      "fitwell",
+      "fashion-men",
+      "fitwell shoes classic-107",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709d5",
+    "name": "Denimo T-Shirts Max-102",
+    "brand": "Denimo",
+    "category_slug": "fashion-men-t-shirts",
+    "category_name": "T-Shirts",
+    "group": "fashion-men",
+    "description": "Denimo T-Shirts Max-102 by Denimo is a t-shirts essential. A versatile wardrobe essential designed for comfortable everyday wear. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Denimo",
+      "Category": "T-Shirts",
+      "Model": "Max-102",
+      "Material": "Comfort-fit blended fabric",
+      "Care": "Machine wash cold",
+      "Fit": "Regular fit"
+    },
+    "price": 598.8,
+    "discount_percent": 15,
+    "final_price": 508.98,
+    "rating": 4.2,
+    "review_count": 132,
+    "stock": 30,
+    "in_stock": true,
+    "images": [
+      "/images/products/denimo-t-shirts-max-102.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "t-shirts",
+      "denimo",
+      "fashion-men",
+      "denimo t-shirts max-102",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709dc",
+    "name": "UrbanThread Wallets X-109",
+    "brand": "UrbanThread",
+    "category_slug": "fashion-men-wallets",
+    "category_name": "Wallets",
+    "group": "fashion-men",
+    "description": "UrbanThread Wallets X-109 by UrbanThread is a wallets essential. A versatile wardrobe essential designed for comfortable everyday wear. See the specifications for product details.",
+    "specifications": {
+      "Brand": "UrbanThread",
+      "Category": "Wallets",
+      "Model": "X-109",
+      "Material": "Comfort-fit blended fabric",
+      "Care": "Machine wash cold",
+      "Fit": "Regular fit"
+    },
+    "price": 948.1,
+    "discount_percent": 20,
+    "final_price": 758.48,
+    "rating": 4.0,
+    "review_count": 461,
+    "stock": 17,
+    "in_stock": true,
+    "images": [
+      "/images/products/urbanthread-wallets-x-109.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "wallets",
+      "urbanthread",
+      "fashion-men",
+      "urbanthread wallets x-109",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709db",
+    "name": "Northline Watches Edge-108",
+    "brand": "Northline",
+    "category_slug": "fashion-men-watches",
+    "category_name": "Watches",
+    "group": "fashion-men",
+    "description": "Northline Watches Edge-108 by Northline is a watches essential. A versatile wardrobe essential designed for comfortable everyday wear. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Northline",
+      "Category": "Watches",
+      "Model": "Edge-108",
+      "Material": "Comfort-fit blended fabric",
+      "Care": "Machine wash cold",
+      "Fit": "Regular fit"
+    },
+    "price": 898.2,
+    "discount_percent": 15,
+    "final_price": 763.47,
+    "rating": 4.8,
+    "review_count": 414,
+    "stock": 96,
+    "in_stock": true,
+    "images": [
+      "/images/products/northline-watches-edge-108.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "watches",
+      "northline",
+      "fashion-men",
+      "northline watches edge-108",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709ec",
+    "name": "Aarohi Accessories Plus-113",
+    "brand": "Aarohi",
+    "category_slug": "fashion-women-accessories",
+    "category_name": "Accessories",
+    "group": "fashion-women",
+    "description": "Aarohi Accessories Plus-113 by Aarohi is a accessories essential. A thoughtfully styled essential designed for comfort and versatile occasions. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Aarohi",
+      "Category": "Accessories",
+      "Model": "Plus-113",
+      "Material": "Soft, comfortable blended fabric",
+      "Care": "Gentle wash; dry in shade",
+      "Fit": "Regular fit"
+    },
+    "price": 1377.7,
+    "discount_percent": 10,
+    "final_price": 1239.93,
+    "rating": 4.4,
+    "review_count": 649,
+    "stock": 61,
+    "in_stock": true,
+    "images": [
+      "/images/products/aarohi-accessories-plus-113.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "accessories",
+      "aarohi",
+      "fashion-women",
+      "aarohi accessories plus-113",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709e1",
+    "name": "Vivante Dresses Max-102",
+    "brand": "Vivante",
+    "category_slug": "fashion-women-dresses",
+    "category_name": "Dresses",
+    "group": "fashion-women",
+    "description": "Vivante Dresses Max-102 by Vivante is a dresses essential. A thoughtfully styled essential designed for comfort and versatile occasions. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Vivante",
+      "Category": "Dresses",
+      "Model": "Max-102",
+      "Material": "Soft, comfortable blended fabric",
+      "Care": "Gentle wash; dry in shade",
+      "Fit": "Regular fit"
+    },
+    "price": 718.8,
+    "discount_percent": 15,
+    "final_price": 610.98,
+    "rating": 4.2,
+    "review_count": 132,
+    "stock": 30,
+    "in_stock": true,
+    "images": [
+      "/images/products/vivante-dresses-max-102.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "dresses",
+      "vivante",
+      "fashion-women",
+      "vivante dresses max-102",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709e9",
+    "name": "Vivante Handbags Air-110",
+    "brand": "Vivante",
+    "category_slug": "fashion-women-handbags",
+    "category_name": "Handbags",
+    "group": "fashion-women",
+    "description": "Vivante Handbags Air-110 by Vivante is a handbags essential. A thoughtfully styled essential designed for comfort and versatile occasions. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Vivante",
+      "Category": "Handbags",
+      "Model": "Air-110",
+      "Material": "Soft, comfortable blended fabric",
+      "Care": "Gentle wash; dry in shade",
+      "Fit": "Regular fit"
+    },
+    "price": 1198.0,
+    "discount_percent": 25,
+    "final_price": 898.5,
+    "rating": 4.1,
+    "review_count": 508,
+    "stock": 28,
+    "in_stock": true,
+    "images": [
+      "/images/products/vivante-handbags-air-110.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "handbags",
+      "vivante",
+      "fashion-women",
+      "vivante handbags air-110",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709e5",
+    "name": "Vivante Jeans Prime-106",
+    "brand": "Vivante",
+    "category_slug": "fashion-women-jeans",
+    "category_name": "Jeans",
+    "group": "fashion-women",
+    "description": "Vivante Jeans Prime-106 by Vivante is a jeans essential. A thoughtfully styled essential designed for comfort and versatile occasions. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Vivante",
+      "Category": "Jeans",
+      "Model": "Prime-106",
+      "Material": "Soft, comfortable blended fabric",
+      "Care": "Gentle wash; dry in shade",
+      "Fit": "Regular fit"
+    },
+    "price": 958.4,
+    "discount_percent": 35,
+    "final_price": 622.96,
+    "rating": 4.6,
+    "review_count": 320,
+    "stock": 74,
+    "in_stock": true,
+    "images": [
+      "/images/products/vivante-jeans-prime-106.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "jeans",
+      "vivante",
+      "fashion-women",
+      "vivante jeans prime-106",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709eb",
+    "name": "Petalcraft Jewelry Max-112",
+    "brand": "Petalcraft",
+    "category_slug": "fashion-women-jewelry",
+    "category_name": "Jewelry",
+    "group": "fashion-women",
+    "description": "Petalcraft Jewelry Max-112 by Petalcraft is a jewelry essential. A thoughtfully styled essential designed for comfort and versatile occasions. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Petalcraft",
+      "Category": "Jewelry",
+      "Model": "Max-112",
+      "Material": "Soft, comfortable blended fabric",
+      "Care": "Gentle wash; dry in shade",
+      "Fit": "Regular fit"
+    },
+    "price": 1317.8,
+    "discount_percent": 35,
+    "final_price": 856.57,
+    "rating": 4.3,
+    "review_count": 602,
+    "stock": 50,
+    "in_stock": true,
+    "images": [
+      "/images/products/petalcraft-jewelry-max-112.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "jewelry",
+      "petalcraft",
+      "fashion-women",
+      "petalcraft jewelry max-112",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709e2",
+    "name": "Lumen Kurtis Plus-103",
+    "brand": "Lumen",
+    "category_slug": "fashion-women-kurtis",
+    "category_name": "Kurtis",
+    "group": "fashion-women",
+    "description": "Lumen Kurtis Plus-103 by Lumen is a kurtis essential. A thoughtfully styled essential designed for comfort and versatile occasions. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Lumen",
+      "Category": "Kurtis",
+      "Model": "Plus-103",
+      "Material": "Soft, comfortable blended fabric",
+      "Care": "Gentle wash; dry in shade",
+      "Fit": "Regular fit"
+    },
+    "price": 778.7,
+    "discount_percent": 20,
+    "final_price": 622.96,
+    "rating": 4.3,
+    "review_count": 179,
+    "stock": 41,
+    "in_stock": true,
+    "images": [
+      "/images/products/lumen-kurtis-plus-103.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "kurtis",
+      "lumen",
+      "fashion-women",
+      "lumen kurtis plus-103",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709e6",
+    "name": "Lumen Makeup Classic-107",
+    "brand": "Lumen",
+    "category_slug": "fashion-women-makeup",
+    "category_name": "Makeup",
+    "group": "fashion-women",
+    "description": "Lumen Makeup Classic-107 by Lumen is a makeup essential. A thoughtfully styled essential designed for comfort and versatile occasions. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Lumen",
+      "Category": "Makeup",
+      "Model": "Classic-107",
+      "Material": "Soft, comfortable blended fabric",
+      "Care": "Gentle wash; dry in shade",
+      "Fit": "Regular fit"
+    },
+    "price": 1018.3,
+    "discount_percent": 10,
+    "final_price": 916.47,
+    "rating": 4.7,
+    "review_count": 367,
+    "stock": 85,
+    "in_stock": true,
+    "images": [
+      "/images/products/lumen-makeup-classic-107.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "makeup",
+      "lumen",
+      "fashion-women",
+      "lumen makeup classic-107",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709e0",
+    "name": "Aarohi Sarees Pro-101",
+    "brand": "Aarohi",
+    "category_slug": "fashion-women-sarees",
+    "category_name": "Sarees",
+    "group": "fashion-women",
+    "description": "Aarohi Sarees Pro-101 by Aarohi is a sarees essential. A thoughtfully styled essential designed for comfort and versatile occasions. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Aarohi",
+      "Category": "Sarees",
+      "Model": "Pro-101",
+      "Material": "Soft, comfortable blended fabric",
+      "Care": "Gentle wash; dry in shade",
+      "Fit": "Regular fit"
+    },
+    "price": 658.9,
+    "discount_percent": 10,
+    "final_price": 593.01,
+    "rating": 4.1,
+    "review_count": 85,
+    "stock": 19,
+    "in_stock": true,
+    "images": [
+      "/images/products/aarohi-sarees-pro-101.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "sarees",
+      "aarohi",
+      "fashion-women",
+      "aarohi sarees pro-101",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709e8",
+    "name": "Aarohi Shoes X-109",
+    "brand": "Aarohi",
+    "category_slug": "fashion-women-shoes",
+    "category_name": "Shoes",
+    "group": "fashion-women",
+    "description": "Aarohi Shoes X-109 by Aarohi is a shoes essential. A thoughtfully styled essential designed for comfort and versatile occasions. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Aarohi",
+      "Category": "Shoes",
+      "Model": "X-109",
+      "Material": "Soft, comfortable blended fabric",
+      "Care": "Gentle wash; dry in shade",
+      "Fit": "Regular fit"
+    },
+    "price": 1138.1,
+    "discount_percent": 20,
+    "final_price": 910.48,
+    "rating": 4.0,
+    "review_count": 461,
+    "stock": 17,
+    "in_stock": true,
+    "images": [
+      "/images/products/aarohi-shoes-x-109.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "shoes",
+      "aarohi",
+      "fashion-women",
+      "aarohi shoes x-109",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709e7",
+    "name": "Petalcraft Skincare Edge-108",
+    "brand": "Petalcraft",
+    "category_slug": "fashion-women-skincare",
+    "category_name": "Skincare",
+    "group": "fashion-women",
+    "description": "Petalcraft Skincare Edge-108 by Petalcraft is a skincare essential. A thoughtfully styled essential designed for comfort and versatile occasions. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Petalcraft",
+      "Category": "Skincare",
+      "Model": "Edge-108",
+      "Material": "Soft, comfortable blended fabric",
+      "Care": "Gentle wash; dry in shade",
+      "Fit": "Regular fit"
+    },
+    "price": 1078.2,
+    "discount_percent": 15,
+    "final_price": 916.47,
+    "rating": 4.8,
+    "review_count": 414,
+    "stock": 96,
+    "in_stock": true,
+    "images": [
+      "/images/products/petalcraft-skincare-edge-108.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "skincare",
+      "petalcraft",
+      "fashion-women",
+      "petalcraft skincare edge-108",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709e3",
+    "name": "Petalcraft T-Shirts Lite-104",
+    "brand": "Petalcraft",
+    "category_slug": "fashion-women-t-shirts",
+    "category_name": "T-Shirts",
+    "group": "fashion-women",
+    "description": "Petalcraft T-Shirts Lite-104 by Petalcraft is a t-shirts essential. A thoughtfully styled essential designed for comfort and versatile occasions. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Petalcraft",
+      "Category": "T-Shirts",
+      "Model": "Lite-104",
+      "Material": "Soft, comfortable blended fabric",
+      "Care": "Gentle wash; dry in shade",
+      "Fit": "Regular fit"
+    },
+    "price": 838.6,
+    "discount_percent": 25,
+    "final_price": 628.95,
+    "rating": 4.4,
+    "review_count": 226,
+    "stock": 52,
+    "in_stock": true,
+    "images": [
+      "/images/products/petalcraft-t-shirts-lite-104.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "t-shirts",
+      "petalcraft",
+      "fashion-women",
+      "petalcraft t-shirts lite-104",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709e4",
+    "name": "Aarohi Tops Ultra-105",
+    "brand": "Aarohi",
+    "category_slug": "fashion-women-tops",
+    "category_name": "Tops",
+    "group": "fashion-women",
+    "description": "Aarohi Tops Ultra-105 by Aarohi is a tops essential. A thoughtfully styled essential designed for comfort and versatile occasions. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Aarohi",
+      "Category": "Tops",
+      "Model": "Ultra-105",
+      "Material": "Soft, comfortable blended fabric",
+      "Care": "Gentle wash; dry in shade",
+      "Fit": "Regular fit"
+    },
+    "price": 898.5,
+    "discount_percent": 30,
+    "final_price": 628.95,
+    "rating": 4.5,
+    "review_count": 273,
+    "stock": 63,
+    "in_stock": true,
+    "images": [
+      "/images/products/aarohi-tops-ultra-105.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "tops",
+      "aarohi",
+      "fashion-women",
+      "aarohi tops ultra-105",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709ea",
+    "name": "Lumen Watches Pro-111",
+    "brand": "Lumen",
+    "category_slug": "fashion-women-watches",
+    "category_name": "Watches",
+    "group": "fashion-women",
+    "description": "Lumen Watches Pro-111 by Lumen is a watches essential. A thoughtfully styled essential designed for comfort and versatile occasions. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Lumen",
+      "Category": "Watches",
+      "Model": "Pro-111",
+      "Material": "Soft, comfortable blended fabric",
+      "Care": "Gentle wash; dry in shade",
+      "Fit": "Regular fit"
+    },
+    "price": 1257.9,
+    "discount_percent": 30,
+    "final_price": 880.53,
+    "rating": 4.2,
+    "review_count": 555,
+    "stock": 39,
+    "in_stock": true,
+    "images": [
+      "/images/products/lumen-watches-pro-111.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "watches",
+      "lumen",
+      "fashion-women",
+      "lumen watches pro-111",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a22",
+    "name": "PixelForge Board Games Max-102",
+    "brand": "PixelForge",
+    "category_slug": "games-board-games",
+    "category_name": "Board Games",
+    "group": "games",
+    "description": "PixelForge Board Games Max-102 by PixelForge is a board games essential. A fun pick for game nights, creative play, and hours of entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "PixelForge",
+      "Category": "Board Games",
+      "Model": "Max-102",
+      "Players": "2 or more (game dependent)",
+      "Age group": "See product packaging",
+      "In the box": "Game components and instructions"
+    },
+    "price": 598.8,
+    "discount_percent": 15,
+    "final_price": 508.98,
+    "rating": 4.2,
+    "review_count": 132,
+    "stock": 30,
+    "in_stock": true,
+    "images": [
+      "/images/products/pixelforge-board-games-max-102.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "board games",
+      "pixelforge",
+      "games",
+      "pixelforge board games max-102",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a24",
+    "name": "PlayCore Console Games Lite-104",
+    "brand": "PlayCore",
+    "category_slug": "games-console-games",
+    "category_name": "Console Games",
+    "group": "games",
+    "description": "PlayCore Console Games Lite-104 by PlayCore is a console games essential. A fun pick for game nights, creative play, and hours of entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "PlayCore",
+      "Category": "Console Games",
+      "Model": "Lite-104",
+      "Players": "2 or more (game dependent)",
+      "Age group": "See product packaging",
+      "In the box": "Game components and instructions"
+    },
+    "price": 698.6,
+    "discount_percent": 25,
+    "final_price": 523.95,
+    "rating": 4.4,
+    "review_count": 226,
+    "stock": 52,
+    "in_stock": true,
+    "images": [
+      "/images/products/playcore-console-games-lite-104.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "console games",
+      "playcore",
+      "games",
+      "playcore console games lite-104",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a27",
+    "name": "PlayCore Educational Games Classic-107",
+    "brand": "PlayCore",
+    "category_slug": "games-educational-games",
+    "category_name": "Educational Games",
+    "group": "games",
+    "description": "PlayCore Educational Games Classic-107 by PlayCore is a educational games essential. A fun pick for game nights, creative play, and hours of entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "PlayCore",
+      "Category": "Educational Games",
+      "Model": "Classic-107",
+      "Players": "2 or more (game dependent)",
+      "Age group": "See product packaging",
+      "In the box": "Game components and instructions"
+    },
+    "price": 848.3,
+    "discount_percent": 10,
+    "final_price": 763.47,
+    "rating": 4.7,
+    "review_count": 367,
+    "stock": 85,
+    "in_stock": true,
+    "images": [
+      "/images/products/playcore-educational-games-classic-107.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "educational games",
+      "playcore",
+      "games",
+      "playcore educational games classic-107",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a28",
+    "name": "PixelForge Gaming Accessories Edge-108",
+    "brand": "PixelForge",
+    "category_slug": "games-gaming-accessories",
+    "category_name": "Gaming Accessories",
+    "group": "games",
+    "description": "PixelForge Gaming Accessories Edge-108 by PixelForge is a gaming accessories essential. A fun pick for game nights, creative play, and hours of entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "PixelForge",
+      "Category": "Gaming Accessories",
+      "Model": "Edge-108",
+      "Players": "2 or more (game dependent)",
+      "Age group": "See product packaging",
+      "In the box": "Game components and instructions"
+    },
+    "price": 898.2,
+    "discount_percent": 15,
+    "final_price": 763.47,
+    "rating": 4.8,
+    "review_count": 414,
+    "stock": 96,
+    "in_stock": true,
+    "images": [
+      "/images/products/pixelforge-gaming-accessories-edge-108.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "gaming accessories",
+      "pixelforge",
+      "games",
+      "pixelforge gaming accessories edge-108",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a25",
+    "name": "PixelForge Kids Games Ultra-105",
+    "brand": "PixelForge",
+    "category_slug": "games-kids-games",
+    "category_name": "Kids Games",
+    "group": "games",
+    "description": "PixelForge Kids Games Ultra-105 by PixelForge is a kids games essential. A fun pick for game nights, creative play, and hours of entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "PixelForge",
+      "Category": "Kids Games",
+      "Model": "Ultra-105",
+      "Players": "2 or more (game dependent)",
+      "Age group": "See product packaging",
+      "In the box": "Game components and instructions"
+    },
+    "price": 748.5,
+    "discount_percent": 30,
+    "final_price": 523.95,
+    "rating": 4.5,
+    "review_count": 273,
+    "stock": 63,
+    "in_stock": true,
+    "images": [
+      "/images/products/pixelforge-kids-games-ultra-105.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "kids games",
+      "pixelforge",
+      "games",
+      "pixelforge kids games ultra-105",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a23",
+    "name": "BoardHaus PC Games Plus-103",
+    "brand": "BoardHaus",
+    "category_slug": "games-pc-games",
+    "category_name": "PC Games",
+    "group": "games",
+    "description": "BoardHaus PC Games Plus-103 by BoardHaus is a pc games essential. A fun pick for game nights, creative play, and hours of entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "BoardHaus",
+      "Category": "PC Games",
+      "Model": "Plus-103",
+      "Players": "2 or more (game dependent)",
+      "Age group": "See product packaging",
+      "In the box": "Game components and instructions"
+    },
+    "price": 648.7,
+    "discount_percent": 20,
+    "final_price": 518.96,
+    "rating": 4.3,
+    "review_count": 179,
+    "stock": 41,
+    "in_stock": true,
+    "images": [
+      "/images/products/boardhaus-pc-games-plus-103.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "pc games",
+      "boardhaus",
+      "games",
+      "boardhaus pc games plus-103",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a26",
+    "name": "BoardHaus Puzzle Games Prime-106",
+    "brand": "BoardHaus",
+    "category_slug": "games-puzzle-games",
+    "category_name": "Puzzle Games",
+    "group": "games",
+    "description": "BoardHaus Puzzle Games Prime-106 by BoardHaus is a puzzle games essential. A fun pick for game nights, creative play, and hours of entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "BoardHaus",
+      "Category": "Puzzle Games",
+      "Model": "Prime-106",
+      "Players": "2 or more (game dependent)",
+      "Age group": "See product packaging",
+      "In the box": "Game components and instructions"
+    },
+    "price": 798.4,
+    "discount_percent": 35,
+    "final_price": 518.96,
+    "rating": 4.6,
+    "review_count": 320,
+    "stock": 74,
+    "in_stock": true,
+    "images": [
+      "/images/products/boardhaus-puzzle-games-prime-106.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "puzzle games",
+      "boardhaus",
+      "games",
+      "boardhaus puzzle games prime-106",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a21",
+    "name": "PlayCore Video Games Pro-101",
+    "brand": "PlayCore",
+    "category_slug": "games-video-games",
+    "category_name": "Video Games",
+    "group": "games",
+    "description": "PlayCore Video Games Pro-101 by PlayCore is a video games essential. A fun pick for game nights, creative play, and hours of entertainment. See the specifications for product details.",
+    "specifications": {
+      "Brand": "PlayCore",
+      "Category": "Video Games",
+      "Model": "Pro-101",
+      "Players": "2 or more (game dependent)",
+      "Age group": "See product packaging",
+      "In the box": "Game components and instructions"
+    },
+    "price": 548.9,
+    "discount_percent": 10,
+    "final_price": 494.01,
+    "rating": 4.1,
+    "review_count": 85,
+    "stock": 19,
+    "in_stock": true,
+    "images": [
+      "/images/products/playcore-video-games-pro-101.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "video games",
+      "playcore",
+      "games",
+      "playcore video games pro-101",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a13",
+    "name": "Cozora Bathroom Accessories Max-112",
+    "brand": "Cozora",
+    "category_slug": "home-bathroom-accessories",
+    "category_name": "Bathroom Accessories",
+    "group": "home",
+    "description": "Cozora Bathroom Accessories Max-112 by Cozora is a bathroom accessories essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Cozora",
+      "Category": "Bathroom Accessories",
+      "Model": "Max-112",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 657.8,
+    "discount_percent": 35,
+    "final_price": 427.57,
+    "rating": 4.3,
+    "review_count": 602,
+    "stock": 50,
+    "in_stock": true,
+    "images": [
+      "/images/products/cozora-bathroom-accessories-max-112.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "bathroom accessories",
+      "cozora",
+      "home",
+      "cozora bathroom accessories max-112",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a0d",
+    "name": "Cozora Bedsheets Prime-106",
+    "brand": "Cozora",
+    "category_slug": "home-bedsheets",
+    "category_name": "Bedsheets",
+    "group": "home",
+    "description": "Cozora Bedsheets Prime-106 by Cozora is a bedsheets essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Cozora",
+      "Category": "Bedsheets",
+      "Model": "Prime-106",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 478.4,
+    "discount_percent": 35,
+    "final_price": 310.96,
+    "rating": 4.6,
+    "review_count": 320,
+    "stock": 74,
+    "in_stock": true,
+    "images": [
+      "/images/products/cozora-bedsheets-prime-106.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "bedsheets",
+      "cozora",
+      "home",
+      "cozora bedsheets prime-106",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a0c",
+    "name": "NestWell Cleaning Products Ultra-105",
+    "brand": "NestWell",
+    "category_slug": "home-cleaning-products",
+    "category_name": "Cleaning Products",
+    "group": "home",
+    "description": "NestWell Cleaning Products Ultra-105 by NestWell is a cleaning products essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "NestWell",
+      "Category": "Cleaning Products",
+      "Model": "Ultra-105",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 448.5,
+    "discount_percent": 30,
+    "final_price": 313.95,
+    "rating": 4.5,
+    "review_count": 273,
+    "stock": 63,
+    "in_stock": true,
+    "images": [
+      "/images/products/nestwell-cleaning-products-ultra-105.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "cleaning products",
+      "nestwell",
+      "home",
+      "nestwell cleaning products ultra-105",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a0b",
+    "name": "HomeCraft Cookware Lite-104",
+    "brand": "HomeCraft",
+    "category_slug": "home-cookware",
+    "category_name": "Cookware",
+    "group": "home",
+    "description": "HomeCraft Cookware Lite-104 by HomeCraft is a cookware essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "HomeCraft",
+      "Category": "Cookware",
+      "Model": "Lite-104",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 418.6,
+    "discount_percent": 25,
+    "final_price": 313.95,
+    "rating": 4.4,
+    "review_count": 226,
+    "stock": 52,
+    "in_stock": true,
+    "images": [
+      "/images/products/homecraft-cookware-lite-104.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "cookware",
+      "homecraft",
+      "home",
+      "homecraft cookware lite-104",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a0f",
+    "name": "NestWell Curtains Edge-108",
+    "brand": "NestWell",
+    "category_slug": "home-curtains",
+    "category_name": "Curtains",
+    "group": "home",
+    "description": "NestWell Curtains Edge-108 by NestWell is a curtains essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "NestWell",
+      "Category": "Curtains",
+      "Model": "Edge-108",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 538.2,
+    "discount_percent": 15,
+    "final_price": 457.47,
+    "rating": 4.8,
+    "review_count": 414,
+    "stock": 96,
+    "in_stock": true,
+    "images": [
+      "/images/products/nestwell-curtains-edge-108.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "curtains",
+      "nestwell",
+      "home",
+      "nestwell curtains edge-108",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a12",
+    "name": "NestWell Furniture Pro-111",
+    "brand": "NestWell",
+    "category_slug": "home-furniture",
+    "category_name": "Furniture",
+    "group": "home",
+    "description": "NestWell Furniture Pro-111 by NestWell is a furniture essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "NestWell",
+      "Category": "Furniture",
+      "Model": "Pro-111",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 627.9,
+    "discount_percent": 30,
+    "final_price": 439.53,
+    "rating": 4.2,
+    "review_count": 555,
+    "stock": 39,
+    "in_stock": true,
+    "images": [
+      "/images/products/nestwell-furniture-pro-111.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "furniture",
+      "nestwell",
+      "home",
+      "nestwell furniture pro-111",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a16",
+    "name": "Cozora Gardening Products Ultra-115",
+    "brand": "Cozora",
+    "category_slug": "home-gardening-products",
+    "category_name": "Gardening Products",
+    "group": "home",
+    "description": "Cozora Gardening Products Ultra-115 by Cozora is a gardening products essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Cozora",
+      "Category": "Gardening Products",
+      "Model": "Ultra-115",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 747.5,
+    "discount_percent": 20,
+    "final_price": 598.0,
+    "rating": 4.6,
+    "review_count": 743,
+    "stock": 83,
+    "in_stock": true,
+    "images": [
+      "/images/products/cozora-gardening-products-ultra-115.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "gardening products",
+      "cozora",
+      "home",
+      "cozora gardening products ultra-115",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a11",
+    "name": "HomeCraft Home Decor Air-110",
+    "brand": "HomeCraft",
+    "category_slug": "home-home-decor",
+    "category_name": "Home Decor",
+    "group": "home",
+    "description": "HomeCraft Home Decor Air-110 by HomeCraft is a home decor essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "HomeCraft",
+      "Category": "Home Decor",
+      "Model": "Air-110",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 598.0,
+    "discount_percent": 25,
+    "final_price": 448.5,
+    "rating": 4.1,
+    "review_count": 508,
+    "stock": 28,
+    "in_stock": true,
+    "images": [
+      "/images/products/homecraft-home-decor-air-110.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "home decor",
+      "homecraft",
+      "home",
+      "homecraft home decor air-110",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a08",
+    "name": "HomeCraft Kitchen Tools Pro-101",
+    "brand": "HomeCraft",
+    "category_slug": "home-kitchen-tools",
+    "category_name": "Kitchen Tools",
+    "group": "home",
+    "description": "HomeCraft Kitchen Tools Pro-101 by HomeCraft is a kitchen tools essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "HomeCraft",
+      "Category": "Kitchen Tools",
+      "Model": "Pro-101",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 328.9,
+    "discount_percent": 10,
+    "final_price": 296.01,
+    "rating": 4.1,
+    "review_count": 85,
+    "stock": 19,
+    "in_stock": true,
+    "images": [
+      "/images/products/homecraft-kitchen-tools-pro-101.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "kitchen tools",
+      "homecraft",
+      "home",
+      "homecraft kitchen tools pro-101",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a10",
+    "name": "Cozora Lamps X-109",
+    "brand": "Cozora",
+    "category_slug": "home-lamps",
+    "category_name": "Lamps",
+    "group": "home",
+    "description": "Cozora Lamps X-109 by Cozora is a lamps essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Cozora",
+      "Category": "Lamps",
+      "Model": "X-109",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 568.1,
+    "discount_percent": 20,
+    "final_price": 454.48,
+    "rating": 4.0,
+    "review_count": 461,
+    "stock": 17,
+    "in_stock": true,
+    "images": [
+      "/images/products/cozora-lamps-x-109.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "lamps",
+      "cozora",
+      "home",
+      "cozora lamps x-109",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a15",
+    "name": "NestWell Organizers Lite-114",
+    "brand": "NestWell",
+    "category_slug": "home-organizers",
+    "category_name": "Organizers",
+    "group": "home",
+    "description": "NestWell Organizers Lite-114 by NestWell is a organizers essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "NestWell",
+      "Category": "Organizers",
+      "Model": "Lite-114",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 717.6,
+    "discount_percent": 15,
+    "final_price": 609.96,
+    "rating": 4.5,
+    "review_count": 696,
+    "stock": 72,
+    "in_stock": true,
+    "images": [
+      "/images/products/nestwell-organizers-lite-114.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "organizers",
+      "nestwell",
+      "home",
+      "nestwell organizers lite-114",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a0e",
+    "name": "HomeCraft Pillows Classic-107",
+    "brand": "HomeCraft",
+    "category_slug": "home-pillows",
+    "category_name": "Pillows",
+    "group": "home",
+    "description": "HomeCraft Pillows Classic-107 by HomeCraft is a pillows essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "HomeCraft",
+      "Category": "Pillows",
+      "Model": "Classic-107",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 508.3,
+    "discount_percent": 10,
+    "final_price": 457.47,
+    "rating": 4.7,
+    "review_count": 367,
+    "stock": 85,
+    "in_stock": true,
+    "images": [
+      "/images/products/homecraft-pillows-classic-107.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "pillows",
+      "homecraft",
+      "home",
+      "homecraft pillows classic-107",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a14",
+    "name": "HomeCraft Small Appliances Plus-113",
+    "brand": "HomeCraft",
+    "category_slug": "home-small-appliances",
+    "category_name": "Small Appliances",
+    "group": "home",
+    "description": "HomeCraft Small Appliances Plus-113 by HomeCraft is a small appliances essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "HomeCraft",
+      "Category": "Small Appliances",
+      "Model": "Plus-113",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 687.7,
+    "discount_percent": 10,
+    "final_price": 618.93,
+    "rating": 4.4,
+    "review_count": 649,
+    "stock": 61,
+    "in_stock": true,
+    "images": [
+      "/images/products/homecraft-small-appliances-plus-113.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "small appliances",
+      "homecraft",
+      "home",
+      "homecraft small appliances plus-113",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a09",
+    "name": "NestWell Storage Boxes Max-102",
+    "brand": "NestWell",
+    "category_slug": "home-storage-boxes",
+    "category_name": "Storage Boxes",
+    "group": "home",
+    "description": "NestWell Storage Boxes Max-102 by NestWell is a storage boxes essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "NestWell",
+      "Category": "Storage Boxes",
+      "Model": "Max-102",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 358.8,
+    "discount_percent": 15,
+    "final_price": 304.98,
+    "rating": 4.2,
+    "review_count": 132,
+    "stock": 30,
+    "in_stock": true,
+    "images": [
+      "/images/products/nestwell-storage-boxes-max-102.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "storage boxes",
+      "nestwell",
+      "home",
+      "nestwell storage boxes max-102",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f4870a0a",
+    "name": "Cozora Water Bottles Plus-103",
+    "brand": "Cozora",
+    "category_slug": "home-water-bottles",
+    "category_name": "Water Bottles",
+    "group": "home",
+    "description": "Cozora Water Bottles Plus-103 by Cozora is a water bottles essential. A practical home essential designed to make everyday routines simpler. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Cozora",
+      "Category": "Water Bottles",
+      "Model": "Plus-103",
+      "Material": "Durable everyday-use materials",
+      "Care": "Follow included care instructions",
+      "Use": "Everyday home use"
+    },
+    "price": 388.7,
+    "discount_percent": 20,
+    "final_price": 310.96,
+    "rating": 4.3,
+    "review_count": 179,
+    "stock": 41,
+    "in_stock": true,
+    "images": [
+      "/images/products/cozora-water-bottles-plus-103.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [],
+    "tags": [
+      "water bottles",
+      "cozora",
+      "home",
+      "cozora water bottles plus-103",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709f6",
+    "name": "LittleSprout Accessories Air-110",
+    "brand": "LittleSprout",
+    "category_slug": "kids-accessories",
+    "category_name": "Accessories",
+    "group": "kids",
+    "description": "LittleSprout Accessories Air-110 by LittleSprout is a accessories essential. A cheerful, practical pick made with everyday comfort and family use in mind. See the specifications for product details.",
+    "specifications": {
+      "Brand": "LittleSprout",
+      "Category": "Accessories",
+      "Model": "Air-110",
+      "Material": "Soft, child-friendly materials",
+      "Care": "Follow the product label",
+      "Age group": "See product label"
+    },
+    "price": 798.0,
+    "discount_percent": 25,
+    "final_price": 598.5,
+    "rating": 4.1,
+    "review_count": 508,
+    "stock": 28,
+    "in_stock": true,
+    "images": [
+      "/images/products/littlesprout-accessories-air-110.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "accessories",
+      "littlesprout",
+      "kids",
+      "littlesprout accessories air-110",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709f5",
+    "name": "TinyTots Baby Products X-109",
+    "brand": "TinyTots",
+    "category_slug": "kids-baby-products",
+    "category_name": "Baby Products",
+    "group": "kids",
+    "description": "TinyTots Baby Products X-109 by TinyTots is a baby products essential. A cheerful, practical pick made with everyday comfort and family use in mind. See the specifications for product details.",
+    "specifications": {
+      "Brand": "TinyTots",
+      "Category": "Baby Products",
+      "Model": "X-109",
+      "Material": "Soft, child-friendly materials",
+      "Care": "Follow the product label",
+      "Age group": "See product label"
+    },
+    "price": 758.1,
+    "discount_percent": 20,
+    "final_price": 606.48,
+    "rating": 4.0,
+    "review_count": 461,
+    "stock": 17,
+    "in_stock": true,
+    "images": [
+      "/images/products/tinytots-baby-products-x-109.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "baby products",
+      "tinytots",
+      "kids",
+      "tinytots baby products x-109",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709ed",
+    "name": "LittleSprout Boys Clothing Pro-101",
+    "brand": "LittleSprout",
+    "category_slug": "kids-boys-clothing",
+    "category_name": "Boys Clothing",
+    "group": "kids",
+    "description": "LittleSprout Boys Clothing Pro-101 by LittleSprout is a boys clothing essential. A cheerful, practical pick made with everyday comfort and family use in mind. See the specifications for product details.",
+    "specifications": {
+      "Brand": "LittleSprout",
+      "Category": "Boys Clothing",
+      "Model": "Pro-101",
+      "Material": "Soft, child-friendly materials",
+      "Care": "Follow the product label",
+      "Age group": "See product label"
+    },
+    "price": 438.9,
+    "discount_percent": 10,
+    "final_price": 395.01,
+    "rating": 4.1,
+    "review_count": 85,
+    "stock": 19,
+    "in_stock": true,
+    "images": [
+      "/images/products/littlesprout-boys-clothing-pro-101.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "boys clothing",
+      "littlesprout",
+      "kids",
+      "littlesprout boys clothing pro-101",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709f0",
+    "name": "LittleSprout Dresses Lite-104",
+    "brand": "LittleSprout",
+    "category_slug": "kids-dresses",
+    "category_name": "Dresses",
+    "group": "kids",
+    "description": "LittleSprout Dresses Lite-104 by LittleSprout is a dresses essential. A cheerful, practical pick made with everyday comfort and family use in mind. See the specifications for product details.",
+    "specifications": {
+      "Brand": "LittleSprout",
+      "Category": "Dresses",
+      "Model": "Lite-104",
+      "Material": "Soft, child-friendly materials",
+      "Care": "Follow the product label",
+      "Age group": "See product label"
+    },
+    "price": 558.6,
+    "discount_percent": 25,
+    "final_price": 418.95,
+    "rating": 4.4,
+    "review_count": 226,
+    "stock": 52,
+    "in_stock": true,
+    "images": [
+      "/images/products/littlesprout-dresses-lite-104.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "dresses",
+      "littlesprout",
+      "kids",
+      "littlesprout dresses lite-104",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709ee",
+    "name": "Playpal Girls Clothing Max-102",
+    "brand": "Playpal",
+    "category_slug": "kids-girls-clothing",
+    "category_name": "Girls Clothing",
+    "group": "kids",
+    "description": "Playpal Girls Clothing Max-102 by Playpal is a girls clothing essential. A cheerful, practical pick made with everyday comfort and family use in mind. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Playpal",
+      "Category": "Girls Clothing",
+      "Model": "Max-102",
+      "Material": "Soft, child-friendly materials",
+      "Care": "Follow the product label",
+      "Age group": "See product label"
+    },
+    "price": 478.8,
+    "discount_percent": 15,
+    "final_price": 406.98,
+    "rating": 4.2,
+    "review_count": 132,
+    "stock": 30,
+    "in_stock": true,
+    "images": [
+      "/images/products/playpal-girls-clothing-max-102.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "girls clothing",
+      "playpal",
+      "kids",
+      "playpal girls clothing max-102",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709f1",
+    "name": "Playpal Pants Ultra-105",
+    "brand": "Playpal",
+    "category_slug": "kids-pants",
+    "category_name": "Pants",
+    "group": "kids",
+    "description": "Playpal Pants Ultra-105 by Playpal is a pants essential. A cheerful, practical pick made with everyday comfort and family use in mind. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Playpal",
+      "Category": "Pants",
+      "Model": "Ultra-105",
+      "Material": "Soft, child-friendly materials",
+      "Care": "Follow the product label",
+      "Age group": "See product label"
+    },
+    "price": 598.5,
+    "discount_percent": 30,
+    "final_price": 418.95,
+    "rating": 4.5,
+    "review_count": 273,
+    "stock": 63,
+    "in_stock": true,
+    "images": [
+      "/images/products/playpal-pants-ultra-105.webp"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "pants",
+      "playpal",
+      "kids",
+      "playpal pants ultra-105",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709f4",
+    "name": "Playpal School Bags Edge-108",
+    "brand": "Playpal",
+    "category_slug": "kids-school-bags",
+    "category_name": "School Bags",
+    "group": "kids",
+    "description": "Playpal School Bags Edge-108 by Playpal is a school bags essential. A cheerful, practical pick made with everyday comfort and family use in mind. See the specifications for product details.",
+    "specifications": {
+      "Brand": "Playpal",
+      "Category": "School Bags",
+      "Model": "Edge-108",
+      "Material": "Soft, child-friendly materials",
+      "Care": "Follow the product label",
+      "Age group": "See product label"
+    },
+    "price": 718.2,
+    "discount_percent": 15,
+    "final_price": 610.47,
+    "rating": 4.8,
+    "review_count": 414,
+    "stock": 96,
+    "in_stock": true,
+    "images": [
+      "/images/products/playpal-school-bags-edge-108.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "school bags",
+      "playpal",
+      "kids",
+      "playpal school bags edge-108",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709f2",
+    "name": "TinyTots Shoes Prime-106",
+    "brand": "TinyTots",
+    "category_slug": "kids-shoes",
+    "category_name": "Shoes",
+    "group": "kids",
+    "description": "TinyTots Shoes Prime-106 by TinyTots is a shoes essential. A cheerful, practical pick made with everyday comfort and family use in mind. See the specifications for product details.",
+    "specifications": {
+      "Brand": "TinyTots",
+      "Category": "Shoes",
+      "Model": "Prime-106",
+      "Material": "Soft, child-friendly materials",
+      "Care": "Follow the product label",
+      "Age group": "See product label"
+    },
+    "price": 638.4,
+    "discount_percent": 35,
+    "final_price": 414.96,
+    "rating": 4.6,
+    "review_count": 320,
+    "stock": 74,
+    "in_stock": true,
+    "images": [
+      "/images/products/tinytots-shoes-prime-106.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "shoes",
+      "tinytots",
+      "kids",
+      "tinytots shoes prime-106",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709ef",
+    "name": "TinyTots T-Shirts Plus-103",
+    "brand": "TinyTots",
+    "category_slug": "kids-t-shirts",
+    "category_name": "T-Shirts",
+    "group": "kids",
+    "description": "TinyTots T-Shirts Plus-103 by TinyTots is a t-shirts essential. A cheerful, practical pick made with everyday comfort and family use in mind. See the specifications for product details.",
+    "specifications": {
+      "Brand": "TinyTots",
+      "Category": "T-Shirts",
+      "Model": "Plus-103",
+      "Material": "Soft, child-friendly materials",
+      "Care": "Follow the product label",
+      "Age group": "See product label"
+    },
+    "price": 518.7,
+    "discount_percent": 20,
+    "final_price": 414.96,
+    "rating": 4.3,
+    "review_count": 179,
+    "stock": 41,
+    "in_stock": true,
+    "images": [
+      "/images/products/tinytots-t-shirts-plus-103.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "t-shirts",
+      "tinytots",
+      "kids",
+      "tinytots t-shirts plus-103",
+      "offer"
+    ],
+    "is_deal": true
+  },
+  {
+    "id": "6b252c9af995fd28f48709f3",
+    "name": "LittleSprout Toys Classic-107",
+    "brand": "LittleSprout",
+    "category_slug": "kids-toys",
+    "category_name": "Toys",
+    "group": "kids",
+    "description": "LittleSprout Toys Classic-107 by LittleSprout is a toys essential. A cheerful, practical pick made with everyday comfort and family use in mind. See the specifications for product details.",
+    "specifications": {
+      "Brand": "LittleSprout",
+      "Category": "Toys",
+      "Model": "Classic-107",
+      "Material": "Soft, child-friendly materials",
+      "Care": "Follow the product label",
+      "Age group": "See product label"
+    },
+    "price": 678.3,
+    "discount_percent": 10,
+    "final_price": 610.47,
+    "rating": 4.7,
+    "review_count": 367,
+    "stock": 85,
+    "in_stock": true,
+    "images": [
+      "/images/products/littlesprout-toys-classic-107.avif"
+    ],
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "toys",
+      "littlesprout",
+      "kids",
+      "littlesprout toys classic-107",
+      "offer"
+    ],
+    "is_deal": true
+  }
+]

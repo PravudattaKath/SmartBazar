@@ -7,6 +7,7 @@ import { useAuth } from "../../context/AuthContext";
 import { useWishlist } from "../../context/WishlistContext";
 import ProductGrid from "../../components/ProductGrid";
 import { Spinner } from "../../components/Loading";
+import { CATALOG_ONLY } from "../../services/productService";
 
 export default function ProductDetails() {
   const { id } = useParams();
@@ -68,12 +69,12 @@ export default function ProductDetails() {
       <div className="grid md:grid-cols-2 gap-10">
         <div className="aspect-square bg-line/30 dark:bg-ink/40 rounded-card overflow-hidden">
           <img
-            src={product.images?.[0] || `/images/products/${product.group || "home"}.svg`}
+            src={product.images?.[0] || `${import.meta.env.BASE_URL}images/products/${product.group || "home"}.svg`}
             alt={product.name}
             className="w-full h-full object-cover"
             onError={(event) => {
               event.currentTarget.onerror = null;
-              event.currentTarget.src = `/images/products/${product.group || "home"}.svg`;
+              event.currentTarget.src = `${import.meta.env.BASE_URL}images/products/${product.group || "home"}.svg`;
             }}
           />
         </div>
@@ -143,7 +144,7 @@ export default function ProductDetails() {
           </p>
           <p className="text-sm text-ink/60 dark:text-paper/60 mt-1">Estimated delivery: 3-5 business days</p>
 
-          <div className="flex gap-3 mt-6">
+          {!CATALOG_ONLY && <div className="flex gap-3 mt-6">
             <button
               onClick={handleAddToCart}
               disabled={!product.in_stock}
@@ -169,7 +170,7 @@ export default function ProductDetails() {
             >
               <Heart size={18} fill={wishlisted ? "currentColor" : "none"} />
             </button>
-          </div>
+          </div>}
 
           {product.specifications && Object.keys(product.specifications).length > 0 && (
             <div className="mt-8">
